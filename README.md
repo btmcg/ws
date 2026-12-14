@@ -18,7 +18,7 @@ It is a learning project, not a general-purpose WebSocket library.
 | `src/util` | SHA-1, Base64, byte buffer, string helpers |
 | `src/test_client` | a client that sends fragmented messages and checks the echo |
 | `tests/` | Catch2 unit tests |
-| `test.html` | a browser page for trying the server by hand |
+| `tools/test.html` | a browser page for trying the server by hand |
 
 ## Build and run
 
