@@ -88,10 +88,7 @@ add_project_arguments(cpp_args, language : 'cpp')
 # spdlog
 #
 spdlog_proj = subproject('spdlog', default_options: [
-    'bench=false',
     'default_library=static',
-    'example=false', 
-    'install=false',
     'tests=disabled',
 ])
 spdlog_dep = spdlog_proj.get_variable('spdlog_dep')

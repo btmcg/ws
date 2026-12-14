@@ -8,6 +8,7 @@
 #include <unistd.h>  // ::gethostname
 #include <algorithm> // std::equal
 #include <bit>       // std::byteswap
+#include <climits>   // HOST_NAME_MAX
 #include <cstdlib>   // EXIT_FAILURE, EXIT_SUCCESS
 #include <cstring>   // std::memset, std::strerror
 
